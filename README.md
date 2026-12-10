@@ -1,13 +1,8 @@
 # QuizMe
 
-A simple SOC Analyst exam-practice website using the supplied 200-question bank.
+Responsive SOC Analyst exam practice with two modules and 300 multiple-choice questions.
 
-- Topic-based or full 200-question practice
-- Optional 120-minute timer
-- Question navigator and progress tracking
-- Submit to see score and review correct answers
-- Missed questions show the source explanation
-- Unlimited retakes and browser-local attempt history
-- Responsive mobile-friendly layout
+- **Module 1 — SOC Analyst Foundations (200):** original bank covering SOC operations, incident response, threat intelligence, tools, Active Directory, networking and Windows logs.
+- **Module 2 — Advanced SOC Operations (100):** original scenario-based questions covering SIEM, network and endpoint analysis, identity, email, threat hunting, detection engineering, malware/forensics, banking SOC scenarios and cloud/incident operations.
 
-Deploys as a static site on Vercel. No account or database required.
+Features: module/topic selection, optional timer, question navigation, answer review with explanations, unlimited retakes, local attempt history and responsive layout. Static frontend; no server or environment variables required.
